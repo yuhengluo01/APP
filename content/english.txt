@@ -1,0 +1,211 @@
+@region english | 英语森林 | 🌲 | #2F6B3A | #7CD36B
+
+# 第1章 核心词汇
+## 高频动词（一） | slime
+C 动词是阅读的骨架 | 考研英语二的阅读和翻译里，句子的意思主要靠动词撑起来。\n这一关的 15 个高频动词：abandon 放弃、acknowledge 承认、allocate 分配、anticipate 预期、assess 评估、attribute 归因、cite 引用、clarify 澄清、compensate 补偿、consolidate 巩固、constrain 限制、deem 认为、derive 源自、diminish 减少。
+C 记忆小窍门 | 拆词根：\n· anti（预先）+ cip（拿）→ anticipate 提前拿到 → 预料\n· al（加强）+ locate（放置）→ allocate 分配\n· con（一起）+ strain（拉紧）→ constrain 限制\n搭配一起记：attribute A to B 把 A 归因于 B
+Q 「anticipate」的意思是 | 预期；预料 | 参与 | 欣赏 | 宣布 | anti-（预先）+ cip（拿）：提前拿到 → 预料。
+Q 「allocate」最接近哪个意思？ | 分配；拨出 | 定位 | 提倡 | 联合 | allocate funds to… 把资金分配给…
+Q The committee will ___ the impact of the new policy. | assess | assert | assist | assume | assess the impact 评估影响；assert 断言，assist 协助，assume 假定。
+Q 「acknowledge」的意思是 | 承认；致谢 | 获得知识 | 积累 | 适应 | acknowledge the fact 承认事实；acknowledgement 致谢。
+M 把单词和意思配对 | diminish == 减少 ;; derive == 获得；源自 ;; deem == 认为 ;; cite == 引用 | derive from 源自；deem it necessary 认为有必要。
+Q Many experts ___ the decline to rising costs. | attribute | contribute | distribute | substitute | attribute A to B 把 A 归因于 B。
+Q 「compensate for」的意思是 | 弥补；补偿 | 竞争 | 抱怨 | 遵守 | compensate for the loss 弥补损失。
+Q 「constrain」的意思是 | 限制；约束 | 建造 | 包含 | 咨询 | constraint 名词：约束条件。
+Q The report aims to ___ the confusion about the new rules. | clarify | classify | qualify | glorify | clarify 澄清；classify 分类；qualify 使有资格。
+Q 「consolidate」的意思是 | 巩固；合并 | 安慰 | 咨询 | 构成 | consolidate one's position 巩固地位。
+
+## 高频动词（二） | slime
+C 带前缀的动词 | under- 在下面：undermine 从底下挖 → 削弱\nover- 越过：overlook 目光越过 → 忽视\nen- 使：enhance 使提高、ensure 使确定\n阅读题中 undermine、overlook 常带负面态度。
+C 三个「保证」别混 | ensure 确保（让事情一定发生）\ninsure 给…上保险\nassure 向某人保证（assure sb. of sth.）
+Q 「undermine」的意思是 | 逐渐削弱；暗中破坏 | 低估 | 强调 | 理解 | under（在下面）+ mine（挖）：从底下挖 → 削弱。
+Q 「facilitate」的意思是 | 促进；使便利 | 伪造 | 着迷 | 面对 | facilitate communication 促进交流。
+Q The new law will ___ heavy fines on polluters. | impose | expose | oppose | propose | impose A on B 把 A 强加于 B。
+Q 「overlook」最常见的意思是 | 忽视；俯瞰 | 仔细检查 | 预见 | 超越 | overlook the problem 忽视问题；也可以指「俯瞰」。
+M 把单词和意思配对 | foster == 培养；促进 ;; yield == 产生；屈服 ;; exploit == 开发；剥削 ;; pursue == 追求 | exploit 可以是中性的「开发利用」，也可以是贬义的「剥削」。
+Q 「implement」作动词时的意思是 | 实施；执行 | 暗示 | 补充 | 改进 | implement a plan 实施计划；作名词是「工具」。
+Q These findings ___ the view that sleep affects memory. | reinforce | reject | remind | refund | reinforce 加强、巩固（观点）。
+Q 「justify」的意思是 | 证明…正当；为…辩护 | 调整 | 审判 | 享受 | justify one's decision 为决定辩护。
+Q 「ensure」的意思是 | 确保 | 给…上保险 | 使安心 | 包围 | ensure 确保；insure 上保险；assure 向…保证。
+Q New problems began to ___ after the merger. | emerge | merge | emit | submerge | emerge 出现、浮现；merge 合并；submerge 淹没。
+
+## 高频名词 | bat
+C 名词后缀 | -sus / -sion / -tion：consensus 共识、implication 含义\n-ity：capacity 容量、priority 优先\n-ism：mechanism 机制\n看到后缀就知道它是名词，句子成分更好判断。
+C 特殊复数 | 来自希腊语、拉丁语的词复数不规则：\nphenomenon → phenomena 现象\ncriterion → criteria 标准\ndatum → data 数据\nanalysis → analyses 分析
+Q 「consensus」的意思是 | 共识 | 人口普查 | 感觉 | 后果 | reach a consensus 达成共识；census 才是人口普查。
+Q 「dilemma」的意思是 | 两难困境 | 稀释 | 尊严 | 方言 | be in a dilemma 进退两难。
+Q Tax cuts can serve as an ___ for companies to invest. | incentive | incident | intention | instinct | incentive 激励；incident 事件；instinct 本能。
+M 把单词和意思配对 | implication == 含义；影响 ;; controversy == 争议 ;; prospect == 前景 ;; threshold == 门槛；临界点 | implication 在阅读题里常考「言外之意」。
+Q 「bias」的意思是 | 偏见；偏向 | 基础 | 圣经 | 双倍 | gender bias 性别偏见。
+Q 「scenario」的意思是 | 设想的情况；情景 | 风景 | 剧场 | 计划书 | worst-case scenario 最坏的情况。
+Q The economy is gaining ___ after a slow start. | momentum | moment | monument | memento | momentum 势头、动力。
+Q 「capacity」的意思是 | 容量；能力 | 首都 | 资本 | 俘虏 | production capacity 产能。
+Q 「priority」的意思是 | 优先事项 | 先验 | 祷告 | 隐私 | top priority 头等大事。
+Q 「phenomenon」的复数形式是 | phenomena | phenomenons | phenomenones | phenomenas | -on 结尾的希腊词复数变 -a，如 criterion → criteria。
+
+## 高频形容词 | bat
+C 态度词是阅读的考点 | 阅读里常考作者态度：\n正面：favorable 赞成的、optimistic 乐观的\n负面：skeptical 怀疑的、critical 批评的\n中性：objective 客观的、neutral 中立的\n注意：考研阅读中作者态度极少是 indifferent（漠不关心）。
+C 成对记忆 | explicit 明确的 ↔ implicit 含蓄的\ncomprehensive 全面的 ≠ comprehensible 可理解的\nlegitimate 合法的、正当的 ↔ illegitimate 不合法的
+Q 「skeptical」的意思是 | 怀疑的 | 熟练的 | 骨骼的 | 讽刺的 | 阅读态度题常见：skeptical 怀疑，是负面态度。
+Q 「vulnerable」的意思是 | 易受伤害的；脆弱的 | 有价值的 | 庸俗的 | 多变的 | be vulnerable to 易受…影响。
+Q 「inevitable」的意思是 | 不可避免的 | 无价的 | 看不见的 | 不可战胜的 | in-（不）+ evitable（可避免的）。
+M 把单词和意思配对 | explicit == 明确的 ;; implicit == 含蓄的 ;; arbitrary == 武断的；任意的 ;; ambiguous == 模棱两可的 | explicit 和 implicit 是一对反义词。
+Q Her explanation sounds ___, but we need more evidence. | plausible | pleasant | punishable | portable | plausible 似乎合理的；but 后面说还需要证据，说明只是「听起来合理」。
+Q 「substantial」的意思是 | 大量的；实质的 | 替代的 | 潜意识的 | 微妙的 | a substantial increase 大幅增长。
+Q 「obsolete」的意思是 | 过时的；淘汰的 | 绝对的 | 顽固的 | 明显的 | obsolete technology 过时的技术。
+Q 「prevalent」的意思是 | 普遍的；流行的 | 预防的 | 相关的 | 优先的 | prevalent = widespread。
+Q 「legitimate」的意思是 | 合法的；正当的 | 传奇的 | 立法的 | 合理化的 | legitimate concern 合理的担忧。
+Q 「comprehensive」的意思是 | 全面的；综合的 | 可理解的 | 有同情心的 | 强制的 | 注意区分 comprehensible（可理解的）。
+
+## BOSS·词汇巨龙 | dragon | boss
+C BOSS 战说明 | 这一关混合了本章所有单词。\n答对 7 题以上才能拿 2 星，9 题以上 3 星。\n心不够了记得喝 ❤️ 生命药水！
+Q Rising costs may ___ public trust in the system. | undermine | underline | undertake | underestimate | undermine trust 削弱信任；underline 强调；undertake 承担。
+M 名词复习：配对 | consensus == 共识 ;; incentive == 激励 ;; dilemma == 困境 ;; bias == 偏见 | 第一章名词复习。
+Q 「anticipate」的近义词是 | expect | accept | except | inspect | anticipate ≈ expect 预期。
+Q 哪个单词的意思是「促进；使便利」？ | facilitate | fascinate | fabricate | falsify | fascinate 使着迷；fabricate 捏造；falsify 伪造。
+Q 「attribute A to B」的意思是 | 把 A 归因于 B | 把 A 贡献给 B | 把 A 分配给 B | 把 A 替换成 B | contribute to 促成；distribute 分配；substitute 替代。
+Q The author is ___ about the new theory, questioning its evidence. | skeptical | enthusiastic | indifferent | optimistic | 后面说 questioning its evidence（质疑证据），态度是怀疑。
+Q 「obsolete」的反义词是 | up-to-date | out-of-date | worn-out | broken-down | obsolete 过时的 ↔ up-to-date 最新的。
+M 动词复习：配对 | assess == 评估 ;; impose == 强加 ;; yield == 产生 ;; cite == 引用 | 第一章动词复习。
+Q 「vulnerable to」的意思是 | 易受…伤害 | 对…有价值 | 对…有偏见 | 对…有用 | Children are vulnerable to online risks.
+Q comprehensive 和 comprehensible 的区别是 | 前者是「全面的」，后者是「可理解的」 | 前者是「可理解的」，后者是「全面的」 | 两个意思完全相同 | 都是「有同情心的」 | 形近词辨析，阅读里很容易看错。
+
+# 第2章 熟词僻义与短语
+## 熟词僻义（一） | slime
+C 熟词僻义是什么 | 很多简单单词在考研文章里用的是不常见的意思，比如：\naddress 处理（问题）\nbill 法案\nfine 罚款\nsound 健全的、合理的\n用熟悉的意思去理解，整句就会读错。
+C 判断方法 | 1. 先看词性：fine 作名词 → 罚款\n2. 再看搭配：pass a bill 通过法案\n3. 代回原句看是否通顺
+Q The government must address the housing problem. 句中 address 的意思是 | 处理；解决 | 地址 | 演讲 | 称呼 | address a problem 处理问题。
+Q Congress passed the bill last week. 句中 bill 的意思是 | 法案 | 账单 | 鸟嘴 | 钞票 | pass a bill 通过法案。
+Q He was given a fine for speeding. 句中 fine 的意思是 | 罚款 | 好的 | 细的 | 晴朗 | fine 作名词表示「罚款」。
+Q The meeting lasted three hours. 句中 last 的意思是 | 持续 | 最后的 | 上一个 | 最不可能的 | last 作动词表示「持续」。
+Q The company is in a sound financial position. 句中 sound 的意思是 | 健全的；可靠的 | 声音 | 听起来 | 睡得香的 | sound advice 合理的建议。
+Q All drivers must observe the traffic rules. 句中 observe 的意思是 | 遵守 | 观察 | 评论 | 庆祝 | observe 还有「遵守」「庆祝（节日）」的意思。
+M 熟词僻义：配对 | command respect == 赢得尊重 ;; issue stamps == 发行邮票 ;; a key figure == 关键人物 ;; a third party == 第三方 | command、issue、figure、party 的僻义。
+Q I figure that he won't come. 句中 figure 的意思是 | 认为；估计 | 数字 | 身材 | 图表 | figure 作动词表示「认为」；figure out 弄明白。
+Q Both parties signed the contract. 句中 parties 的意思是 | （合同）当事方 | 聚会 | 政党 | 小组 | 在法律语境里，party 是「当事人」。
+Q She has a good command of English. 句中 command 的意思是 | 掌握；运用能力 | 命令 | 指挥 | 俯瞰 | have a good command of 熟练掌握。
+
+## 熟词僻义（二） | slime
+C 名词当动词用 | 很多名词可以直接当动词用：\nhouse 容纳\nshoulder 承担\nchampion 拥护\nstem（from）源于\n句子里如果找不到谓语，就看看是不是名词当了动词。
+C 再来几个 | novel 作形容词：新颖的\ncheck 抑制、阻止\ncredit 功劳、赞扬\ndeliver on 兑现（承诺）
+Q This is a novel approach to teaching. 句中 novel 的意思是 | 新颖的 | 小说 | 长篇的 | 新手 | novel 作形容词表示「新颖的」。
+Q Measures were taken to check the spread of the virus. 句中 check 的意思是 | 抑制；阻止 | 检查 | 支票 | 核对 | check the spread 阻止蔓延。
+Q She has long championed women's rights. 句中 championed 的意思是 | 拥护；捍卫 | 获得冠军 | 挑战 | 赞助 | champion 作动词表示「拥护」。
+Q Parents should not shoulder all the costs. 句中 shoulder 的意思是 | 承担 | 肩膀 | 推开 | 拒绝 | shoulder the responsibility 承担责任。
+Q The problem stems from poor management. 句中 stems from 的意思是 | 源于 | 阻止 | 是…的枝干 | 导致 | stem from = result from = originate from。
+Q The new museum will house 3,000 artworks. 句中 house 的意思是 | 容纳；收藏 | 房子 | 住宿 | 建造 | house 作动词表示「容纳」。
+M 常见搭配：配对 | take credit == 领功劳 ;; deliver on a promise == 兑现承诺 ;; the rule applies to == 这条规定适用于 ;; take measures == 采取措施 | 动词和常见搭配一起记。
+Q The politician failed to deliver on his promises. 句中 deliver on 的意思是 | 兑现 | 投递 | 发表演说 | 交付货物 | deliver on a promise 兑现承诺。
+Q He got all the credit for the project. 句中 credit 的意思是 | 功劳；赞扬 | 信用卡 | 学分 | 贷款 | give sb. credit for 把功劳归于某人。
+Q This rule does not apply to students. 句中 apply to 的意思是 | 适用于 | 申请 | 涂抹 | 应用于机器 | apply to 适用于；apply for 申请。
+
+## 动词短语 | bat
+C 短语不能只看字面 | 动词 + 介词/副词以后，意思往往变了：\nturn down 拒绝\nrule out 排除\ngive rise to 导致\naccount for 解释；占（比例）
+C 同义短语成组记 | 导致：bring about = give rise to = lead to = result in\n弥补：make up for = compensate for\n考虑：take into account = take into consideration
+Q 「account for」最常见的两个意思是 | 解释；（在数量上）占 | 账户；计算 | 依靠；信任 | 报告；记录 | Women account for 60% of… 女性占 60%。
+Q 「give rise to」的意思是 | 引起；导致 | 上升 | 让步 | 放弃 | give rise to = bring about = lead to。
+Q The police have not ___ the possibility of murder. | ruled out | ruled over | turned out | carried out | rule out 排除。
+M 把短语和意思配对 | carry out == 执行；实施 ;; turn down == 拒绝；调低 ;; cope with == 应对 ;; keep up with == 跟上 | 高频动词短语。
+Q 「live up to」的意思是 | 不辜负；达到（期望） | 生活在…之上 | 熬过 | 一直住到 | live up to expectations 不负众望。
+Q We must ___ the cost of travel when planning. | take into account | take apart | take over | take off | take sth. into account 考虑到某事。
+Q 「come up with」的意思是 | 想出；提出 | 赶上 | 遇到 | 出现 | come up with an idea 想出主意。
+Q 「make up for」的意思是 | 弥补 | 化妆 | 组成 | 编造 | 和 compensate for 同义；make up 是「组成」「编造」。
+Q 「bring about」的意思是 | 导致；引起 | 带来（物品） | 发生 | 使苏醒 | bring about changes 带来变化。
+Q He ___ the job offer because the salary was too low. | turned down | turned up | turned out | turned in | turn down 拒绝；turn up 出现；turn out 结果是；turn in 上交。
+
+## 逻辑信号词 | golem
+C 信号词决定阅读方向 | 转折：but、however、nevertheless、yet\n因果：therefore、thus、consequently\n递进：moreover、furthermore\n对比：whereas、in contrast\n让步：admittedly、granted、although
+C 读到转折要警惕 | 「Admittedly…, but…」「Granted…, however…」\n先让步承认，再表达真实观点。\n作者的观点一般在转折词之后。
+Q 下列哪个词表示转折？ | nevertheless | moreover | therefore | furthermore | nevertheless 然而；其余三个分别表示递进、因果、递进。
+Q 「whereas」表示 | 对比（而） | 因为 | 因此 | 尽管如此 | Some like tea, whereas others prefer coffee.
+Q 「provided that」的意思是 | 只要；如果 | 已经提供了 | 证明了 | 尽管 | provided that = on condition that。
+M 把信号词和作用配对 | moreover == 而且（递进） ;; consequently == 因此（因果） ;; nonetheless == 然而（转折） ;; namely == 即（解释） | 读到信号词，就能预测下文的方向。
+Q 阅读时一般最该重点看哪个词后面的内容？ | but / however | and | for example | also | 转折之后往往是作者真正的观点。
+Q The plan is cheap; ___, it is risky. | however | therefore | for instance | in other words | 前后两句意思相反，要用转折词。
+Q 「in contrast」的意思是 | 相比之下 | 与此相同 | 总之 | 实际上 | 用来对比两种情况。
+Q 「not so much A as B」的意思是 | 与其说 A，不如说 B | 不像 A 那么 B | A 和 B 一样多 | 不仅 A，而且 B | 句子的重点在 B。
+Q 「for instance」后面一般接 | 例子 | 结论 | 转折 | 原因 | 例子是用来支撑前面观点的，做题时要回到观点句。
+Q 「Admittedly…, but…」这种结构里，作者的观点在哪里？ | but 之后 | Admittedly 之后 | 两部分同样重要 | 文章开头 | 让步 + 转折：先承认，再表达真实观点。
+
+## BOSS·熟词魔龙 | dragon | boss
+C BOSS 战说明 | 本章复习：熟词僻义 + 动词短语 + 逻辑信号词。\n遇到熟词先别急着用最常见的意思，要看语境！
+Q The new law aims to check rising prices. 句中 check 的意思是 | 抑制 | 检查 | 支付 | 确认 | 熟词僻义：check = curb，抑制。
+Q 「stem from」的近义表达是 | originate from | lead to | result in | give rise to | 后三个都是「导致」，方向正好相反。
+M 本章短语：配对 | rule out == 排除 ;; account for == 解释；占 ;; live up to == 不辜负 ;; make up for == 弥补 | 本章短语复习。
+Q She was fined for parking illegally. 句中 fined 的意思是 | 被罚款 | 被表扬 | 被找到 | 被提醒 | fine 作动词表示「罚款」。
+Q 「Granted, the method works; however, it is costly.」作者强调的是 | 这个方法代价高 | 这个方法有效 | 这个方法新颖 | 这个方法简单 | Granted 表示让步，however 后面才是重点。
+Q 「a sound argument」的意思是 | 合理的论点 | 响亮的争论 | 听起来的论点 | 安全的辩论 | sound 的熟词僻义：合理的。
+Q 「Women account for half of the workforce.」的意思是 | 女性占劳动力的一半 | 女性解释了一半的劳动力 | 女性负责一半的劳动 | 女性计算了一半的劳动力 | account for 占（比例）。
+Q 下列表示因果关系的是 | consequently | nevertheless | whereas | likewise | likewise 同样地；nevertheless 转折；whereas 对比。
+Q 「turn down an offer」的意思是 | 拒绝一个提议 | 降低报价 | 推翻提议 | 提出要约 | turn down 拒绝。
+Q The museum houses rare books. 句中 houses 的意思是 | 收藏；容纳 | 房屋 | 修建 | 出租 | house 作动词。
+
+# 第3章 语法与长难句
+## 定语从句 | slime
+C 关系词怎么选 | 看先行词在从句里充当什么成分：\n· 作主语/宾语 → that / which / who\n· 作定语（…的）→ whose\n· 作地点状语 → where\n· 作时间状语 → when\n· 作原因状语 → why
+C 两个易错点 | 1. 逗号后面的非限制性定语从句不能用 that\n2. 先行词是 all、everything 等不定代词时用 that\n3. 介词 + which：the tool with which we cut wood
+Q This is the book ___ I bought yesterday. | that | what | whose | where | 先行词 book 在从句中作宾语，用 that/which（也可以省略）。
+Q 非限制性定语从句（逗号后）不能用哪个关系词引导？ | that | which | who | whose | 逗号后面的非限制性定语从句不能用 that。
+Q The house ___ roof was damaged has been repaired. | whose | which | that | where | 「房子的屋顶」是所属关系，用 whose。
+Q This is the city ___ I was born. | where | which | that | what | 先行词 city 在从句中作地点状语，用 where（= in which）。
+Q This is the city ___ I visited last year. | that | where | when | what | visited 后面缺宾语，用 that/which。和上一题比较一下！
+Q The reason ___ he was late is unknown. | why | which | what | how | reason 在从句中作原因状语，用 why（= for which）。
+Q 「He passed the exam, which surprised everyone.」中 which 指代 | 他通过考试这整件事 | the exam | everyone | He | which 可以指代前面的整个句子。
+Q The tool ___ which we cut the wood is sharp. | with | in | at | for | 用工具切 → with which。
+O 按中文语序排列：「The man who lives next door is a doctor.」 | 住在隔壁的 >> 那个男人 >> 是一名医生 | 英文的定语从句放在名词后面，翻译成中文要放到名词前面。
+Q All ___ he said was true. | that | which | what | who | 先行词是 all、everything 等不定代词时，用 that。
+
+## 名词性从句 | bat
+C 四种名词性从句 | 从句在句子里当名词用：\n· 主语从句：What he said surprised us.\n· 宾语从句：I know that he is right.\n· 表语从句：The problem is that we lack money.\n· 同位语从句：The news that he won excited us.
+C what 和 that 的区别 | what 在从句里作成分（主语/宾语），相当于 the thing that\nthat 不作成分，只起连接作用\n从句缺成分 → what；从句完整 → that
+Q ___ he said surprised us. | What | That | Which | Whether | 从句中 said 后面缺宾语，用 what（= the thing that）。
+Q ___ the earth is round is a fact. | That | What | Which | Whether | 从句成分完整，也没有「是否」的意思，用 that。
+Q I wonder ___ he will come. | whether | that | what | which | wonder 后面接「是否」，用 whether/if。
+Q The news ___ he won the prize excited us. | that | which | what | whether | 同位语从句，解释 news 的具体内容；that 在从句中不作成分。
+Q 「It is said that…」中的 It 是 | 形式主语 | 强调句的 It | 指代前文 | 表示天气的 it | 真正的主语是后面的 that 从句。
+Q 同位语从句和定语从句的关键区别是 | 同位语从句里的 that 不作成分 | 同位语从句里的 that 作宾语 | 只有定语从句能用 that | 二者没有区别 | 定语从句的 that 在从句里作主语或宾语；同位语从句的 that 只起连接作用。
+Q Whether we will go depends on ___ the weather is fine. | whether | that | what | which | 介词后面接「是否」只能用 whether，不能用 if。
+Q The question is ___ we can finish on time. | whether | that | what | which | 表语从句，表示「是否」。
+M 判断从句类型：配对 | What he needs is rest. == 主语从句 ;; I know that he is right. == 宾语从句 ;; The problem is that we lack money. == 表语从句 ;; The idea that we should wait is wrong. == 同位语从句 | 看从句在整个句子中充当什么成分。
+Q 「This is what I want.」中 what 引导的是 | 表语从句 | 定语从句 | 主语从句 | 状语从句 | 跟在系动词 is 后面，作表语。
+
+## 非谓语动词 | golem
+C 三种形式 | to do：目的、将来\ndoing：主动、进行\ndone：被动、完成\nhaving done：动作发生在谓语之前
+C 长难句里怎么处理 | 非谓语不是句子的谓语！\n找主干时，先把 doing/done/to do 短语用括号括起来，剩下的才是主谓宾。
+Q ___ from the hill, the town looks beautiful. | Seen | Seeing | To see | Having seen | 小镇是「被看」的，用过去分词 seen。
+Q The boy ___ under the tree is my brother. | standing | stood | stands | to stand | 男孩主动「站着」，用现在分词作后置定语。
+Q I'm looking forward to ___ you. | seeing | see | be seen | have seen | look forward to 中的 to 是介词，后面接动名词。
+Q The meeting ___ tomorrow is very important. | to be held | held | holding | to hold | 会议是「被举行」，而且发生在将来 → to be held。
+Q Weather ___, we will go hiking. | permitting | permitted | to permit | permits | 独立主格结构：weather 和 permit 是主动关系，用 permitting。
+Q The students stopped ___ when the teacher came in. | talking | to talk | talk | talked | stop doing 停止正在做的事；stop to do 停下来去做另一件事。
+Q 「Given the time limit, we did our best.」中 Given 的意思是 | 考虑到 | 被给予 | 赠送 | 假如没有 | given 作介词，表示「考虑到」。
+Q 长难句里的 doing / done 短语一般是 | 修饰成分，不是谓语 | 句子的谓语 | 主语从句 | 一个独立的句子 | 找主干时先把非谓语短语括起来。
+M 把非谓语形式和含义配对 | to do == 目的或将来 ;; doing == 主动或进行 ;; done == 被动或完成 ;; having done == 先于谓语完成 | 非谓语四种形式的核心含义。
+Q ___ his homework, he went out to play. | Having finished | Finished | To finish | Being finished | 先完成作业再出去玩，主动且先于谓语 → Having finished。
+
+## 倒装、强调与拆句 | golem
+C 倒装什么时候出现 | 否定词放句首：Never / Seldom / Hardly / Not until…\nOnly + 状语放句首：Only then did he…\nso…that 中 so + 形容词放句首\n省略 if 的虚拟语气：Had I known…
+C 拆长难句三步 | 1. 找谓语动词，确定主干\n2. 把从句、非谓语、介词短语括起来\n3. 翻译时定语前置，再调整成通顺的中文
+Q Never ___ such a beautiful sight. | have I seen | I have seen | I saw | did I saw | 否定词 never 放句首，要部分倒装。
+Q Only then ___ the truth. | did he realize | he realized | he did realize | realized he | only + 状语放句首，部分倒装。
+Q 「It was in 2010 that he moved to Beijing.」是 | 强调句 | 定语从句 | 主语从句 | 倒装句 | 去掉 It was…that 后句子仍然完整 → 强调句。
+Q Not only ___ English, but he also speaks French. | does he speak | he speaks | he does speak | speaks he | not only 放句首，前半句部分倒装。
+Q 拆长难句的第一步通常是 | 找出主干的主谓宾 | 逐个查生词 | 从最后一个词开始翻译 | 先翻译从句 | 先抓主干，再挂修饰成分。
+O 按「主语 → 谓语 → 宾语」排列：「The fact that most students prefer online courses suggests that schools need to change.」 | The fact that most students prefer online courses >> suggests >> that schools need to change | 主语带同位语从句，谓语是 suggests，宾语是 that 从句。
+O 按中文语序排列：「Students who sleep well perform better in exams.」 | 睡得好的 >> 学生 >> 在考试中 >> 表现更好 | 定语前置；状语一般放在谓语前面。
+Q Had I known it, I ___ you. | would have told | will tell | would tell | had told | 省略 if 的虚拟倒装：Had I known = If I had known（与过去事实相反）。
+Q 「So difficult was the exam that few passed.」的意思是 | 考试太难，几乎没人通过 | 考试很难，所以很多人通过了 | 考试很容易 | 少数人觉得考试难 | so…that 结构中 so + 形容词放句首，引起倒装。
+Q 下列哪一句是强调句？ | It was Tom that broke the window. | It is said that Tom broke the window. | It is important that Tom came. | It seems that Tom broke the window. | 去掉 It was…that，Tom broke the window 仍然完整，所以是强调句；其余三句都是形式主语句。
+
+## BOSS·语法古龙 | dragon | boss
+C BOSS 战说明 | 本章总复习：定语从句、名词性从句、非谓语、倒装和强调。\n做题口诀：先看缺什么成分，再看主动还是被动。
+Q The book ___ cover is red is mine. | whose | which | that | what | 所属关系用 whose。
+Q ___ surprised me was his attitude. | What | That | Which | It | 主语从句里缺主语，用 what。
+Q Seldom ___ such a mistake. | does he make | he makes | he does make | makes he | seldom 放句首，部分倒装。
+Q ___ in 1900, the bridge is still in use. | Built | Building | To build | Having built | 桥是被建造的，用过去分词。
+M 判断句型：配对 | Never have I seen it. == 倒装句 ;; It was Tom that won. == 强调句 ;; What he said is true. == 主语从句 ;; The man who called is here. == 定语从句 | 第三章句型复习。
+Q The rumor ___ he resigned is false. | that | which | what | whether | 同位语从句，说明 rumor 的具体内容。
+O 按中文语序排列：「The plan that the manager proposed was rejected.」 | 经理提出的 >> 那个计划 >> 被否决了 | 定语从句翻译成前置定语。
+Q Were I you, I ___ the offer. | would accept | will accept | accepted | had accepted | Were I you = If I were you，与现在事实相反。
+Q He kept silent, ___ made her angry. | which | that | what | it | 非限制性定语从句指代整句话，用 which，不能用 that。
+Q 「Not until midnight did he come back.」的意思是 | 他直到午夜才回来 | 他午夜之前就回来了 | 他午夜没有回来 | 他午夜之后一直没回来 | not until 放句首要部分倒装，意思是「直到…才」。

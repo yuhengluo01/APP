@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "CreatorHelper"
+rootProject.name = "JumpyYellow"
 include(":app")

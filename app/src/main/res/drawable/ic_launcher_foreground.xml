@@ -3,16 +3,30 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- 白色视频卡片 -->
+    <!-- 脚 -->
+    <path android:fillColor="#8A9A3B" android:pathData="M37,80 a7,4 0 1,0 14,0 a7,4 0 1,0 -14,0" />
+    <path android:fillColor="#8A9A3B" android:pathData="M57,80 a7,4 0 1,0 14,0 a7,4 0 1,0 -14,0" />
+    <!-- 身体 -->
+    <path android:fillColor="#F2B705" android:pathData="M30,61 a24,20 0 1,0 48,0 a24,20 0 1,0 -48,0" />
+    <path android:fillColor="#FFD43B" android:pathData="M30,60 a24,20 0 1,0 48,0 a24,20 0 1,0 -48,0" />
+    <!-- 肚皮 -->
+    <path android:fillColor="#FFF1C9" android:pathData="M40,67 a14,10 0 1,0 28,0 a14,10 0 1,0 -28,0" />
+    <!-- 眼睛：黄色眼窝 + 绿色眼圈 + 白眼 + 黑瞳 -->
+    <path android:fillColor="#FFD43B" android:pathData="M33.5,41 a10.5,10.5 0 1,0 21,0 a10.5,10.5 0 1,0 -21,0" />
+    <path android:fillColor="#FFD43B" android:pathData="M53.5,41 a10.5,10.5 0 1,0 21,0 a10.5,10.5 0 1,0 -21,0" />
+    <path android:fillColor="#3FAE49" android:pathData="M35,41 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path android:fillColor="#3FAE49" android:pathData="M55,41 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M37,41 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M57,41 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+    <path android:fillColor="#2B2B2B" android:pathData="M42.5,41 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    <path android:fillColor="#2B2B2B" android:pathData="M62.5,41 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    <!-- 腮红 -->
+    <path android:fillColor="#66FF8A8A" android:pathData="M36,55 a4,2.5 0 1,0 8,0 a4,2.5 0 1,0 -8,0" />
+    <path android:fillColor="#66FF8A8A" android:pathData="M64,55 a4,2.5 0 1,0 8,0 a4,2.5 0 1,0 -8,0" />
+    <!-- 嘴 -->
     <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M38,36 H70 A8,8 0 0 1 78,44 V64 A8,8 0 0 1 70,72 H38 A8,8 0 0 1 30,64 V44 A8,8 0 0 1 38,36 Z" />
-    <!-- 粉色播放键 -->
-    <path
-        android:fillColor="#FF7A9A"
-        android:pathData="M48,45 L48,63 L63,54 Z" />
-    <!-- 黄色小星星 -->
-    <path
-        android:fillColor="#FFC94D"
-        android:pathData="M76,24 L78.35,29.76 L84.56,30.22 L79.8,34.24 L81.29,40.28 L76,37 L70.71,40.28 L72.2,34.24 L67.44,30.22 L73.65,29.76 Z" />
+        android:strokeColor="#2B2B2B"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M48,54 Q54,59 60,54" />
 </vector>

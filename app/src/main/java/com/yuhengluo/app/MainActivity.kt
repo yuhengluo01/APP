@@ -1,56 +1,91 @@
 package com.yuhengluo.app
 
+import android.Manifest
+import android.os.Build
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
+import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Button
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableIntStateOf
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
-import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.unit.dp
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.sp
+import java.time.LocalDate
+import java.time.ZoneId
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
-        setContent {
-            MaterialTheme {
-                Scaffold { inner ->
-                    HomeScreen(Modifier.padding(inner))
-                }
-            }
-        }
+        Store.init(this)
+        Reminders.createChannels(this)
+        Reminders.rescheduleAll(this)
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.light(android.graphics.Color.TRANSPARENT, android.graphics.Color.TRANSPARENT),
+            navigationBarStyle = SystemBarStyle.light(android.graphics.Color.WHITE, android.graphics.Color.WHITE)
+        )
+        setContent { CuteTheme { AppRoot() } }
     }
 }
 
+fun defaultPostTime(date: LocalDate): Long =
+    date.atTime(18, 0).atZone(ZoneId.systemDefault()).toInstant().toEpochMilli()
+
+private val tabs = listOf("💡" to "选题", "📅" to "排期", "📚" to "系列", "⚙️" to "设置")
+
 @Composable
-fun HomeScreen(modifier: Modifier = Modifier) {
-    var count by rememberSaveable { mutableIntStateOf(0) }
-    Column(
-        modifier = modifier.fillMaxSize().padding(24.dp),
-        verticalArrangement = Arrangement.Center,
-        horizontalAlignment = Alignment.CenterHorizontally
-    ) {
-        Text("你好，Evan 👋", style = MaterialTheme.typography.headlineMedium)
-        Spacer(Modifier.height(8.dp))
-        Text("这是用 GitHub 云端打包的第一个 App", style = MaterialTheme.typography.bodyLarge)
-        Spacer(Modifier.height(32.dp))
-        Text("点了 $count 次", style = MaterialTheme.typography.titleLarge)
-        Spacer(Modifier.height(16.dp))
-        Button(onClick = { count++ }) { Text("点我") }
+fun AppRoot() {
+    val ctx = LocalContext.current
+    var tab by rememberSaveable { mutableIntStateOf(0) }
+    var postDraft by remember { mutableStateOf<Post?>(null) }
+
+    val launcher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) {}
+    LaunchedEffect(Unit) {
+        if (Build.VERSION.SDK_INT >= 33 && !Reminders.canNotify(ctx)) {
+            launcher.launch(Manifest.permission.POST_NOTIFICATIONS)
+        }
     }
+
+    Scaffold(
+        containerColor = Cream,
+        bottomBar = {
+            NavigationBar(containerColor = Color.White) {
+                tabs.forEachIndexed { i, (emoji, label) ->
+                    NavigationBarItem(
+                        selected = tab == i,
+                        onClick = { tab = i },
+                        icon = { Text(emoji, fontSize = 22.sp) },
+                        label = { Text(label) },
+                        colors = NavigationBarItemDefaults.colors(
+                            indicatorColor = PinkSoft,
+                            selectedTextColor = Pink,
+                            unselectedTextColor = Muted
+                        )
+                    )
+                }
+            }
+        }
+    ) { inner ->
+        Box(Modifier.padding(inner).fillMaxSize()) {
+            when (tab) {
+                0 -> TopicsScreen(onSchedule = { t ->
+                    postDraft = Post(
+                        title = t.title, seriesId = t.seriesId, topicId = t.id,
+                        time = defaultPostTime(LocalDate.now())
+                    )
+                })
+                1 -> CalendarScreen()
+                2 -> SeriesScreen()
+                else -> SettingsScreen()
+            }
+        }
+    }
+
+    postDraft?.let { PostDialog(it, onDismiss = { postDraft = null }) }
 }

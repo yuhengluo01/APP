@@ -27,19 +27,19 @@ jobs:
         run: gradle assembleDebug --no-daemon
 
       - name: Rename APK
-        run: cp app/build/outputs/apk/debug/app-debug.apk MyApp-v${{ github.run_number }}.apk
+        run: cp app/build/outputs/apk/debug/app-debug.apk CreatorHelper-v${{ github.run_number }}.apk
 
       - uses: actions/upload-artifact@v4
         with:
-          name: MyApp-apk
-          path: MyApp-v${{ github.run_number }}.apk
+          name: CreatorHelper-apk
+          path: CreatorHelper-v${{ github.run_number }}.apk
 
       - name: Publish to Release "latest"
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh release delete latest --yes --cleanup-tag || true
-          gh release create latest MyApp-v${{ github.run_number }}.apk \
+          gh release create latest CreatorHelper-v${{ github.run_number }}.apk \
             --title "最新版 v${{ github.run_number }}" \
             --notes "自动构建：${{ github.event.head_commit.message }}" \
             --latest

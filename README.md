@@ -1,9 +1,15 @@
-# 我的App
+# 创作小助手 📱
 
-Kotlin + Jetpack Compose 安卓 App，由 GitHub Actions 云端自动打包。
+给自己用的自媒体创作助手（Kotlin + Jetpack Compose），数据只存在手机本地。
+
+- 💡 **选题看板**：想法 → 制作中 → 已发布
+- 📅 **发布排期日历**：哪天、哪个账号、发什么，到点前推送提醒
+- 📚 **系列进度**：每个系列更到第几期，超过设定天数（默认 3 天）没更新就提醒断更
+- ☀️ **每日提醒**：每天 9:00（可改）推送今天的创作安排和断更提醒
+- 💾 **备份**：设置页一键复制 / 恢复全部数据
 
 ## 下载安装
 
-手机浏览器打开 👉 [Releases / latest](../../releases/tag/latest)，下载 `MyApp-vN.apk` 安装即可（首次需允许"安装未知来源应用"）。
+手机浏览器打开 👉 [Releases / latest](../../releases/tag/latest)，下载 `CreatorHelper-vN.apk` 安装（首次需允许"安装未知来源应用"）。
 
-每次推送到 `main`，都会自动重新打包并更新这个下载页。
+每次推送到 `main`，GitHub Actions 会自动重新打包并更新下载页。覆盖安装新版本不会丢数据。
